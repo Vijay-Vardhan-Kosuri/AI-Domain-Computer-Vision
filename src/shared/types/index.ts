@@ -1,1 +1,1 @@
-export * from './domain';\n
+export * from './domain';

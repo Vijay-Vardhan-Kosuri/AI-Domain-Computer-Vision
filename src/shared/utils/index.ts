@@ -1,1 +1,3 @@
-export * from "./cn";\nexport * from "./format";\nexport * from "./date";\n
+export * from "./cn";
+export * from "./format";
+export * from "./date";

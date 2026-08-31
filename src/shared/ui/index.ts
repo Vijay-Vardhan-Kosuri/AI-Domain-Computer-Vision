@@ -1,1 +1,5 @@
-export * from "./Button";\nexport * from "./Card";\nexport * from "./Badge";\nexport * from "./Input";\nexport * from "./Spinner";\n
+export * from "./Button";
+export * from "./Card";
+export * from "./Badge";
+export * from "./Input";
+export * from "./Spinner";
